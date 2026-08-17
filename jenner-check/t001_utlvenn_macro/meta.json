@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_utlvenn_macro",
+  "source_file": "utl-create-simpe-venn-diagram.sas",
+  "source_blob_sha": "58014fe6502bb2037482eaf30c2cf39dd1fd4de8",
+  "source_commit": "1c6acbda9a2e978d992ef20d57cfdf101412b68d",
+  "notes": "The repo's %utlvenn macro (PROC SQL set-comparison counts + a DATA _NULL_ PUT-drawn 3-circle ASCII Venn diagram) plus its own classa/classb test-data setup (5 rows each, derived from sashelp.class), run verbatim except for stripping a stray non-ASCII byte and trailing whitespace introduced by the source file's encoding. No libnames, paths, or logic changed."
+}
